@@ -1,0 +1,193 @@
+@Ratekr_HostAddress = http://localhost:5041
+
+### Auth
+
+POST {{Ratekr_HostAddress}}/api/auth/signup
+Content-Type: application/json
+
+{
+  "fullName": "Wasif ahmed",
+  "email": "liamanna6144@pemoteme.online",
+  "password": "Password1234",
+  "title": "Developer"
+}
+
+###
+# @name login
+POST {{Ratekr_HostAddress}}/api/auth/login
+Content-Type: application/json
+
+{
+  "email": "xodiba8313@5ivedom.com",
+  "password": "Password123"
+}
+
+###
+POST {{Ratekr_HostAddress}}/api/auth/forgot-password
+Content-Type: application/json
+
+{
+  "email": "xodiba8313@5ivedom.com",
+  "newPassword": "NewPassword123"
+}
+
+###
+POST {{Ratekr_HostAddress}}/api/auth/reset-password
+Content-Type: application/json
+
+{
+  "email": "ali@ratekr.local",
+  "token": "PASTE_TOKEN_HERE",
+  "newPassword": "NewPassword123"
+}
+
+### Employees
+
+GET {{Ratekr_HostAddress}}/api/Employees
+Accept: application/json
+Authorization: Bearer {{login.response.body.$.token}}
+
+###
+GET {{Ratekr_HostAddress}}/api/Employees/1
+Accept: application/json
+Authorization: Bearer {{login.response.body.$.token}}
+
+###
+POST {{Ratekr_HostAddress}}/api/Employees
+Content-Type: application/json
+Authorization: Bearer {{login.response.body.$.token}}
+
+{
+  "fullName": "Sara Khan",
+  "email": "sara@ratekr.local",
+  "password": "Password123",
+  "title": "Designer"
+}
+
+###
+PUT {{Ratekr_HostAddress}}/api/Employees/1
+Content-Type: application/json
+Authorization: Bearer {{login.response.body.$.token}}
+
+{
+  "employeeId": 1,
+  "fullName": "Ali Raza",
+  "email": "ali@ratekr.local",
+  "title": "Senior Developer"
+}
+
+###
+DELETE {{Ratekr_HostAddress}}/api/Employees/1
+Authorization: Bearer {{login.response.body.$.token}}
+
+### Projects
+
+GET {{Ratekr_HostAddress}}/api/Projects
+Accept: application/json
+Authorization: Bearer {{login.response.body.$.token}}
+
+###
+GET {{Ratekr_HostAddress}}/api/Projects/1
+Accept: application/json
+Authorization: Bearer {{login.response.body.$.token}}
+
+###
+POST {{Ratekr_HostAddress}}/api/Projects
+Content-Type: application/json
+Authorization: Bearer {{login.response.body.$.token}}
+
+{
+  "projectName": "RateKr Core",
+  "description": "Project management API",
+  "startDate": "2026-12-20",
+  "targetEndDate": "2027-06-30"
+}
+
+###
+PUT {{Ratekr_HostAddress}}/api/Projects/1
+Content-Type: application/json
+Authorization: Bearer {{login.response.body.$.token}}
+
+{
+  "projectId": 1,
+  "projectName": "RateKr Core",
+  "description": "Updated description",
+  "startDate": "2026-12-20",
+  "targetEndDate": "2027-07-31"
+}
+
+###
+DELETE {{Ratekr_HostAddress}}/api/Projects/1
+Authorization: Bearer {{login.response.body.$.token}}
+
+### ProjectManagers
+
+GET {{Ratekr_HostAddress}}/api/ProjectManagers
+Accept: application/json
+Authorization: Bearer {{login.response.body.$.token}}
+
+###
+GET {{Ratekr_HostAddress}}/api/ProjectManagers/1
+Accept: application/json
+Authorization: Bearer {{login.response.body.$.token}}
+
+###
+POST {{Ratekr_HostAddress}}/api/ProjectManagers
+Content-Type: application/json
+Authorization: Bearer {{login.response.body.$.token}}
+
+{
+  "projectId": 1,
+  "employeeId": 1
+}
+
+###
+PUT {{Ratekr_HostAddress}}/api/ProjectManagers/1
+Content-Type: application/json
+Authorization: Bearer {{login.response.body.$.token}}
+
+{
+  "projectManagerId": 1,
+  "projectId": 1,
+  "employeeId": 1
+}
+
+###
+DELETE {{Ratekr_HostAddress}}/api/ProjectManagers/1
+Authorization: Bearer {{login.response.body.$.token}}
+
+### ProjectMembers
+
+GET {{Ratekr_HostAddress}}/api/ProjectMembers
+Accept: application/json
+Authorization: Bearer {{login.response.body.$.token}}
+
+###
+GET {{Ratekr_HostAddress}}/api/ProjectMembers/1
+Accept: application/json
+Authorization: Bearer {{login.response.body.$.token}}
+
+###
+POST {{Ratekr_HostAddress}}/api/ProjectMembers
+Content-Type: application/json
+Authorization: Bearer {{login.response.body.$.token}}
+
+{
+  "projectId": 1,
+  "employeeId": 1
+}
+
+###
+PUT {{Ratekr_HostAddress}}/api/ProjectMembers/1
+Content-Type: application/json
+Authorization: Bearer {{login.response.body.$.token}}
+
+{
+  "projectMemberId": 1,
+  "projectId": 1,
+  "employeeId": 1
+}
+
+###
+DELETE {{Ratekr_HostAddress}}/api/ProjectMembers/1
+Authorization: Bearer {{login.response.body.$.token}}

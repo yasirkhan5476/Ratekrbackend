@@ -1,0 +1,363 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Asp projects\\Ratekr\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{9AF741F1-8F66-B40B-CD17-4D63BD9ACB46}|Ratekr\\Ratekr.csproj|c:\\asp projects\\ratekr\\ratekr\\ratekr.http||{5703B403-55E7-4C63-8C88-A8F52C7A45C5}",
+      "RelativeMoniker": "D:0:0:{9AF741F1-8F66-B40B-CD17-4D63BD9ACB46}|Ratekr\\Ratekr.csproj|solutionrelative:ratekr\\ratekr.http||{5703B403-55E7-4C63-8C88-A8F52C7A45C5}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9AF741F1-8F66-B40B-CD17-4D63BD9ACB46}|Ratekr\\Ratekr.csproj|c:\\asp projects\\ratekr\\ratekr\\controllers\\authcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9AF741F1-8F66-B40B-CD17-4D63BD9ACB46}|Ratekr\\Ratekr.csproj|solutionrelative:ratekr\\controllers\\authcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9AF741F1-8F66-B40B-CD17-4D63BD9ACB46}|Ratekr\\Ratekr.csproj|c:\\asp projects\\ratekr\\ratekr\\models\\entities\\projectmanager.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9AF741F1-8F66-B40B-CD17-4D63BD9ACB46}|Ratekr\\Ratekr.csproj|solutionrelative:ratekr\\models\\entities\\projectmanager.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Asp projects\\Ratekr\\Ratekr\\Migrations\\20261220072956_RemoveResetfield.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Ratekr\\Migrations\\20261220072956_RemoveResetfield.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9AF741F1-8F66-B40B-CD17-4D63BD9ACB46}|Ratekr\\Ratekr.csproj|c:\\asp projects\\ratekr\\ratekr\\models\\dtos\\employeedtos.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9AF741F1-8F66-B40B-CD17-4D63BD9ACB46}|Ratekr\\Ratekr.csproj|solutionrelative:ratekr\\models\\dtos\\employeedtos.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9AF741F1-8F66-B40B-CD17-4D63BD9ACB46}|Ratekr\\Ratekr.csproj|c:\\asp projects\\ratekr\\ratekr\\models\\dtos\\authdtos.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9AF741F1-8F66-B40B-CD17-4D63BD9ACB46}|Ratekr\\Ratekr.csproj|solutionrelative:ratekr\\models\\dtos\\authdtos.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9AF741F1-8F66-B40B-CD17-4D63BD9ACB46}|Ratekr\\Ratekr.csproj|c:\\asp projects\\ratekr\\ratekr\\models\\entities\\employee.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9AF741F1-8F66-B40B-CD17-4D63BD9ACB46}|Ratekr\\Ratekr.csproj|solutionrelative:ratekr\\models\\entities\\employee.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9AF741F1-8F66-B40B-CD17-4D63BD9ACB46}|Ratekr\\Ratekr.csproj|c:\\asp projects\\ratekr\\ratekr\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{9AF741F1-8F66-B40B-CD17-4D63BD9ACB46}|Ratekr\\Ratekr.csproj|solutionrelative:ratekr\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9AF741F1-8F66-B40B-CD17-4D63BD9ACB46}|Ratekr\\Ratekr.csproj|c:\\asp projects\\ratekr\\ratekr\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9AF741F1-8F66-B40B-CD17-4D63BD9ACB46}|Ratekr\\Ratekr.csproj|solutionrelative:ratekr\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9AF741F1-8F66-B40B-CD17-4D63BD9ACB46}|Ratekr\\Ratekr.csproj|c:\\asp projects\\ratekr\\ratekr\\controllers\\employeescontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9AF741F1-8F66-B40B-CD17-4D63BD9ACB46}|Ratekr\\Ratekr.csproj|solutionrelative:ratekr\\controllers\\employeescontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9AF741F1-8F66-B40B-CD17-4D63BD9ACB46}|Ratekr\\Ratekr.csproj|c:\\asp projects\\ratekr\\ratekr\\controllers\\projectscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9AF741F1-8F66-B40B-CD17-4D63BD9ACB46}|Ratekr\\Ratekr.csproj|solutionrelative:ratekr\\controllers\\projectscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Asp projects\\Ratekr\\Ratekr\\Migrations\\20261220065755_AddAuthfields.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Ratekr\\Migrations\\20261220065755_AddAuthfields.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9AF741F1-8F66-B40B-CD17-4D63BD9ACB46}|Ratekr\\Ratekr.csproj|c:\\asp projects\\ratekr\\ratekr\\controllers\\projectmemberscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9AF741F1-8F66-B40B-CD17-4D63BD9ACB46}|Ratekr\\Ratekr.csproj|solutionrelative:ratekr\\controllers\\projectmemberscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9AF741F1-8F66-B40B-CD17-4D63BD9ACB46}|Ratekr\\Ratekr.csproj|c:\\asp projects\\ratekr\\ratekr\\controllers\\projectmanagerscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9AF741F1-8F66-B40B-CD17-4D63BD9ACB46}|Ratekr\\Ratekr.csproj|solutionrelative:ratekr\\controllers\\projectmanagerscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9AF741F1-8F66-B40B-CD17-4D63BD9ACB46}|Ratekr\\Ratekr.csproj|c:\\asp projects\\ratekr\\ratekr\\models\\entities\\projectmember.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9AF741F1-8F66-B40B-CD17-4D63BD9ACB46}|Ratekr\\Ratekr.csproj|solutionrelative:ratekr\\models\\entities\\projectmember.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9AF741F1-8F66-B40B-CD17-4D63BD9ACB46}|Ratekr\\Ratekr.csproj|c:\\asp projects\\ratekr\\ratekr\\ratekr.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{9AF741F1-8F66-B40B-CD17-4D63BD9ACB46}|Ratekr\\Ratekr.csproj|solutionrelative:ratekr\\ratekr.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9AF741F1-8F66-B40B-CD17-4D63BD9ACB46}|Ratekr\\Ratekr.csproj|c:\\asp projects\\ratekr\\ratekr\\models\\entities\\project.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9AF741F1-8F66-B40B-CD17-4D63BD9ACB46}|Ratekr\\Ratekr.csproj|solutionrelative:ratekr\\models\\entities\\project.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9AF741F1-8F66-B40B-CD17-4D63BD9ACB46}|Ratekr\\Ratekr.csproj|c:\\asp projects\\ratekr\\ratekr\\models\\employeedbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9AF741F1-8F66-B40B-CD17-4D63BD9ACB46}|Ratekr\\Ratekr.csproj|solutionrelative:ratekr\\models\\employeedbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9AF741F1-8F66-B40B-CD17-4D63BD9ACB46}|Ratekr\\Ratekr.csproj|c:\\asp projects\\ratekr\\ratekr\\migrations\\20261219174045_passwordaddedmigration.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9AF741F1-8F66-B40B-CD17-4D63BD9ACB46}|Ratekr\\Ratekr.csproj|solutionrelative:ratekr\\migrations\\20261219174045_passwordaddedmigration.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9AF741F1-8F66-B40B-CD17-4D63BD9ACB46}|Ratekr\\Ratekr.csproj|c:\\asp projects\\ratekr\\ratekr\\migrations\\20261219173226_initailmigration.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9AF741F1-8F66-B40B-CD17-4D63BD9ACB46}|Ratekr\\Ratekr.csproj|solutionrelative:ratekr\\migrations\\20261219173226_initailmigration.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 6,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{cce594b6-0c39-4442-ba28-10c64ac7e89f}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "20261220072956_RemoveResetfield.cs",
+              "DocumentMoniker": "C:\\Asp projects\\Ratekr\\Ratekr\\Migrations\\20261220072956_RemoveResetfield.cs",
+              "RelativeDocumentMoniker": "Ratekr\\Migrations\\20261220072956_RemoveResetfield.cs",
+              "ToolTip": "C:\\Asp projects\\Ratekr\\Ratekr\\Migrations\\20261220072956_RemoveResetfield.cs",
+              "RelativeToolTip": "Ratekr\\Migrations\\20261220072956_RemoveResetfield.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAABFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-20T07:29:56.67Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "Employee.cs",
+              "DocumentMoniker": "C:\\Asp projects\\Ratekr\\Ratekr\\Models\\Entities\\Employee.cs",
+              "RelativeDocumentMoniker": "Ratekr\\Models\\Entities\\Employee.cs",
+              "ToolTip": "C:\\Asp projects\\Ratekr\\Ratekr\\Models\\Entities\\Employee.cs",
+              "RelativeToolTip": "Ratekr\\Models\\Entities\\Employee.cs",
+              "ViewState": "AgIAABcAAAAAAAAAAAAgwB0AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-19T17:12:18.967Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "AuthDtos.cs",
+              "DocumentMoniker": "C:\\Asp projects\\Ratekr\\Ratekr\\Models\\Dtos\\AuthDtos.cs",
+              "RelativeDocumentMoniker": "Ratekr\\Models\\Dtos\\AuthDtos.cs",
+              "ToolTip": "C:\\Asp projects\\Ratekr\\Ratekr\\Models\\Dtos\\AuthDtos.cs",
+              "RelativeToolTip": "Ratekr\\Models\\Dtos\\AuthDtos.cs",
+              "ViewState": "AgIAABMAAAAAAAAAAAAAABgAAABKAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-20T07:00:28.049Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "AuthController.cs",
+              "DocumentMoniker": "C:\\Asp projects\\Ratekr\\Ratekr\\Controllers\\AuthController.cs",
+              "RelativeDocumentMoniker": "Ratekr\\Controllers\\AuthController.cs",
+              "ToolTip": "C:\\Asp projects\\Ratekr\\Ratekr\\Controllers\\AuthController.cs",
+              "RelativeToolTip": "Ratekr\\Controllers\\AuthController.cs",
+              "ViewState": "AgIAABIAAAAAAAAAAAAYwGwAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-20T07:08:51.741Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "ProjectManager.cs",
+              "DocumentMoniker": "C:\\Asp projects\\Ratekr\\Ratekr\\Models\\Entities\\ProjectManager.cs",
+              "RelativeDocumentMoniker": "Ratekr\\Models\\Entities\\ProjectManager.cs",
+              "ToolTip": "C:\\Asp projects\\Ratekr\\Ratekr\\Models\\Entities\\ProjectManager.cs",
+              "RelativeToolTip": "Ratekr\\Models\\Entities\\ProjectManager.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAB4AAABPAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-19T17:13:46.006Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Ratekr.http",
+              "DocumentMoniker": "C:\\Asp projects\\Ratekr\\Ratekr\\Ratekr.http",
+              "RelativeDocumentMoniker": "Ratekr\\Ratekr.http",
+              "ToolTip": "C:\\Asp projects\\Ratekr\\Ratekr\\Ratekr.http",
+              "RelativeToolTip": "Ratekr\\Ratekr.http",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAoAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003502|",
+              "WhenOpened": "2026-12-19T17:52:57.936Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "C:\\Asp projects\\Ratekr\\Ratekr\\appsettings.json",
+              "RelativeDocumentMoniker": "Ratekr\\appsettings.json",
+              "ToolTip": "C:\\Asp projects\\Ratekr\\Ratekr\\appsettings.json",
+              "RelativeToolTip": "Ratekr\\appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAEAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-12-19T17:20:09.965Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Asp projects\\Ratekr\\Ratekr\\Program.cs",
+              "RelativeDocumentMoniker": "Ratekr\\Program.cs",
+              "ToolTip": "C:\\Asp projects\\Ratekr\\Ratekr\\Program.cs",
+              "RelativeToolTip": "Ratekr\\Program.cs",
+              "ViewState": "AgIAAA8AAAAAAAAAAAAAABcAAAADAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-19T17:18:50.489Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "EmployeeDtos.cs",
+              "DocumentMoniker": "C:\\Asp projects\\Ratekr\\Ratekr\\Models\\Dtos\\EmployeeDtos.cs",
+              "RelativeDocumentMoniker": "Ratekr\\Models\\Dtos\\EmployeeDtos.cs",
+              "ToolTip": "C:\\Asp projects\\Ratekr\\Ratekr\\Models\\Dtos\\EmployeeDtos.cs",
+              "RelativeToolTip": "Ratekr\\Models\\Dtos\\EmployeeDtos.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAApAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-20T07:07:03.036Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "EmployeesController.cs",
+              "DocumentMoniker": "C:\\Asp projects\\Ratekr\\Ratekr\\Controllers\\EmployeesController.cs",
+              "RelativeDocumentMoniker": "Ratekr\\Controllers\\EmployeesController.cs",
+              "ToolTip": "C:\\Asp projects\\Ratekr\\Ratekr\\Controllers\\EmployeesController.cs",
+              "RelativeToolTip": "Ratekr\\Controllers\\EmployeesController.cs",
+              "ViewState": "AgIAAFwAAAAAAAAAAAAUwGIAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-19T17:52:52.36Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "ProjectsController.cs",
+              "DocumentMoniker": "C:\\Asp projects\\Ratekr\\Ratekr\\Controllers\\ProjectsController.cs",
+              "RelativeDocumentMoniker": "Ratekr\\Controllers\\ProjectsController.cs",
+              "ToolTip": "C:\\Asp projects\\Ratekr\\Ratekr\\Controllers\\ProjectsController.cs",
+              "RelativeToolTip": "Ratekr\\Controllers\\ProjectsController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAPAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-19T17:53:37.842Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "20261220065755_AddAuthfields.cs",
+              "DocumentMoniker": "C:\\Asp projects\\Ratekr\\Ratekr\\Migrations\\20261220065755_AddAuthfields.cs",
+              "RelativeDocumentMoniker": "Ratekr\\Migrations\\20261220065755_AddAuthfields.cs",
+              "ToolTip": "C:\\Asp projects\\Ratekr\\Ratekr\\Migrations\\20261220065755_AddAuthfields.cs",
+              "RelativeToolTip": "Ratekr\\Migrations\\20261220065755_AddAuthfields.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-20T06:57:55.499Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "ProjectManagersController.cs",
+              "DocumentMoniker": "C:\\Asp projects\\Ratekr\\Ratekr\\Controllers\\ProjectManagersController.cs",
+              "RelativeDocumentMoniker": "Ratekr\\Controllers\\ProjectManagersController.cs",
+              "ToolTip": "C:\\Asp projects\\Ratekr\\Ratekr\\Controllers\\ProjectManagersController.cs",
+              "RelativeToolTip": "Ratekr\\Controllers\\ProjectManagersController.cs",
+              "ViewState": "AgIAAFoAAAAAAAAAAAAYwGwAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-19T17:53:10.742Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "ProjectMembersController.cs",
+              "DocumentMoniker": "C:\\Asp projects\\Ratekr\\Ratekr\\Controllers\\ProjectMembersController.cs",
+              "RelativeDocumentMoniker": "Ratekr\\Controllers\\ProjectMembersController.cs",
+              "ToolTip": "C:\\Asp projects\\Ratekr\\Ratekr\\Controllers\\ProjectMembersController.cs",
+              "RelativeToolTip": "Ratekr\\Controllers\\ProjectMembersController.cs",
+              "ViewState": "AgIAAFoAAAAAAAAAAAAYwGwAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-19T17:53:32.04Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "ProjectMember.cs",
+              "DocumentMoniker": "C:\\Asp projects\\Ratekr\\Ratekr\\Models\\Entities\\ProjectMember.cs",
+              "RelativeDocumentMoniker": "Ratekr\\Models\\Entities\\ProjectMember.cs",
+              "ToolTip": "C:\\Asp projects\\Ratekr\\Ratekr\\Models\\Entities\\ProjectMember.cs",
+              "RelativeToolTip": "Ratekr\\Models\\Entities\\ProjectMember.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAB4AAABNAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-19T17:14:20.721Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "Ratekr.csproj",
+              "DocumentMoniker": "C:\\Asp projects\\Ratekr\\Ratekr\\Ratekr.csproj",
+              "RelativeDocumentMoniker": "Ratekr\\Ratekr.csproj",
+              "ToolTip": "C:\\Asp projects\\Ratekr\\Ratekr\\Ratekr.csproj",
+              "RelativeToolTip": "Ratekr\\Ratekr.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAANAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2026-12-19T16:35:42.53Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "Project.cs",
+              "DocumentMoniker": "C:\\Asp projects\\Ratekr\\Ratekr\\Models\\Entities\\Project.cs",
+              "RelativeDocumentMoniker": "Ratekr\\Models\\Entities\\Project.cs",
+              "ToolTip": "C:\\Asp projects\\Ratekr\\Ratekr\\Models\\Entities\\Project.cs",
+              "RelativeToolTip": "Ratekr\\Models\\Entities\\Project.cs",
+              "ViewState": "AgIAABIAAAAAAAAAAAAYwBAAAAAxAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-19T17:13:03.353Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "EmployeeDbContext.cs",
+              "DocumentMoniker": "C:\\Asp projects\\Ratekr\\Ratekr\\Models\\EmployeeDbContext.cs",
+              "RelativeDocumentMoniker": "Ratekr\\Models\\EmployeeDbContext.cs",
+              "ToolTip": "C:\\Asp projects\\Ratekr\\Ratekr\\Models\\EmployeeDbContext.cs",
+              "RelativeToolTip": "Ratekr\\Models\\EmployeeDbContext.cs",
+              "ViewState": "AgIAABoAAAAAAAAAAAAswBUAAAAoAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-19T17:16:27.236Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "20261219174045_Passwordaddedmigration.cs",
+              "DocumentMoniker": "C:\\Asp projects\\Ratekr\\Ratekr\\Migrations\\20261219174045_Passwordaddedmigration.cs",
+              "RelativeDocumentMoniker": "Ratekr\\Migrations\\20261219174045_Passwordaddedmigration.cs",
+              "ToolTip": "C:\\Asp projects\\Ratekr\\Ratekr\\Migrations\\20261219174045_Passwordaddedmigration.cs",
+              "RelativeToolTip": "Ratekr\\Migrations\\20261219174045_Passwordaddedmigration.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-19T17:40:46.171Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "20261219173226_initailmigration.cs",
+              "DocumentMoniker": "C:\\Asp projects\\Ratekr\\Ratekr\\Migrations\\20261219173226_initailmigration.cs",
+              "RelativeDocumentMoniker": "Ratekr\\Migrations\\20261219173226_initailmigration.cs",
+              "ToolTip": "C:\\Asp projects\\Ratekr\\Ratekr\\Migrations\\20261219173226_initailmigration.cs",
+              "RelativeToolTip": "Ratekr\\Migrations\\20261219173226_initailmigration.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-19T17:32:26.999Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
